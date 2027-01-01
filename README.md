@@ -76,7 +76,7 @@ To find or connect quickly, press `⌘K` on a Mac or `Ctrl+Shift+K` on Windows. 
 <details>
 <summary><b>Hosts</b></summary>
 
-- Name, address, username, port, tags, notes, workspaces and pinning
+- Name, address, username, port, tags, notes, workspaces and pinning.
 - Start typing anywhere to find one, and filter by tag, sign-in method and status
 - Several profiles for one server, such as direct, through a bastion, or as another user
 - Jump hosts, proxy commands, startup commands, environment variables, agent forwarding, and X11 forwarding with [XQuartz](https://www.xquartz.org) on a Mac or an X server such as [VcXsrv](https://github.com/marchaesen/vcxsrv) on Windows
